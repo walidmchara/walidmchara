@@ -134,6 +134,8 @@ I am interested in collaborations and research opportunities in:
 
 🎓 **Google Scholar:** [Walid Mchara](https://scholar.google.com/citations?user=qLkSLIgAAAAJ&hl=en)
 
+💼 **LinkedIn:** [Walid Mchara](https://www.linkedin.com/in/walid-mchara-191a4330/)
+
 📁 **GitHub:** [github.com/walidmchara](https://github.com/walidmchara)
 
 🔬 **Research Portfolio:** [AI-Research-Portfolio](https://github.com/walidmchara/AI-Research-Portfolio)
