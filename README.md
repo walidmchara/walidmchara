@@ -55,7 +55,7 @@ An archived notebook-based study of one-hour-ahead photovoltaic power forecastin
 
 Physics-guided machine learning and Transformer-based modeling for lithium-ion battery thermal runaway severity prediction.
 
-[View Repository →](https://github.com/walidmchara/Thermal-Runaway-Prediction)
+Private repository (unpublished work, available on request).
 
 ### 📈 Time-Series Transformer Lab
 
@@ -103,7 +103,9 @@ Selected publication venues include:
 
 **Measurement • Engineering Applications of Artificial Intelligence • Clean Energy • Results in Engineering • Cybernetics and Systems**
 
-📂 **[Explore my complete AI Research Portfolio →](https://github.com/walidmchara/AI-Research-Portfolio)**
+📂 **[Explore my complete AI Research Portfolio →](https://github.com/walidmchara/AI-Research-Portfolio)** (every paper with its DOI and reproducible code)
+
+🎓 **[All publications on Google Scholar →](https://scholar.google.com/citations?user=qLkSLIgAAAAJ&hl=en)**
 
 ---
 
@@ -129,6 +131,8 @@ I am interested in collaborations and research opportunities in:
 ---
 
 ### 📫 Connect with Me
+
+🎓 **Google Scholar:** [Walid Mchara](https://scholar.google.com/citations?user=qLkSLIgAAAAJ&hl=en)
 
 📁 **GitHub:** [github.com/walidmchara](https://github.com/walidmchara)
 
